@@ -18,7 +18,17 @@ NODE_TLS_REJECT_UNAUTHORIZED=0
 ```
 git checkout dev
 ```
-3. Start your development!
+
+3. Install dependencies
+```
+npm install --legacy-peer-deps
+```
+
+4. Run the program
+```
+npm run dev
+```
+5. Start your development!
 
 ## Dev container
 Recommended using [Visual Studio Code](https://code.visualstudio.com/) for development in container. Check this [document](https://code.visualstudio.com/docs/devcontainers/containers) for setting up a dev container.
@@ -29,4 +39,4 @@ Follow the first 2 step as above
 
   ![Dev Container option](https://github.com/law-assist/DACN-242/wiki/image/reopen-in-container-option.png)
 
-4. Now, you can start developing normally like on your local machine
+4. Now, you can start developing normally after dev container finish building like on your local machine
